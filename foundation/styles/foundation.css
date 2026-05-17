@@ -1,0 +1,146 @@
+@layer components {
+.home-page {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: clip;
+  }
+
+.home-content {
+    container-name: home;
+    container-type: inline-size;
+    width: 100%;
+    max-width: min(390px, 100%);
+    min-width: 0;
+    margin-inline: auto;
+    overflow-x: hidden;
+  }
+
+/**
+   * Figma image fill (center crop) — all provider/product thumbnail media.
+   * Parent must be `position: relative` (or absolute inset) + `overflow: hidden`.
+   */
+  .thumbnail-fill-img {
+    position: absolute;
+    inset: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    object-fit: cover;
+    object-position: center center;
+    pointer-events: none;
+  }
+
+:root {
+    --home-gutter: var(--layout-hr-screen-margin);
+    --scaled-tile-baseline: 86px;
+    --scaled-gap-baseline: 12px;
+    --scaled-design-width: 375px;
+    --shortcut-scale: 1;
+    --shortcuts-gutter: 24px;
+    --carousel-visible-count: 2.5;
+    --carousel-gap: var(--scaled-gap-baseline);
+  }
+
+.home-gutter-inline {
+    padding-inline: var(--home-gutter);
+    box-sizing: border-box;
+  }
+
+.shortcuts-carousel-cq {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
+.shortcuts-carousel-scale-row {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    contain: inline-size;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+.shortcuts-carousel-scale-row::-webkit-scrollbar {
+    display: none;
+  }
+
+.shortcuts-carousel-track {
+    display: inline-flex;
+    vertical-align: top;
+    width: max-content;
+    max-width: none;
+    align-items: flex-start;
+    gap: calc(var(--scaled-gap-baseline) * var(--shortcut-scale));
+    padding: calc(12px * var(--shortcut-scale)) var(--home-gutter) 0;
+    box-sizing: border-box;
+  }
+
+.thumbnail-favorite--m {
+    width: 40px;
+    height: 40px;
+  }
+
+.thumbnail-favorite--l {
+    width: 52px;
+    height: 52px;
+  }
+
+.thumbnail-rating--m {
+    right: calc(8px * var(--thumbnail-m-scale, 1));
+    bottom: calc(8px * var(--thumbnail-m-scale, 1));
+  }
+
+.thumbnail-rating--l {
+    right: calc(12px * var(--thumbnail-l-scale, 1));
+    bottom: calc(12px * var(--thumbnail-l-scale, 1));
+  }
+
+.home-horizontal-scroll-outer {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+  }
+
+.home-horizontal-scroll-row {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    contain: inline-size;
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+.home-horizontal-scroll-row::-webkit-scrollbar {
+    display: none;
+  }
+
+.home-horizontal-scroll-track {
+    display: inline-flex;
+    vertical-align: top;
+    width: max-content;
+    align-items: flex-start;
+    padding-inline: var(--home-gutter);
+    box-sizing: border-box;
+  }
+
+@keyframes floating-tab-bar-enter {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+}

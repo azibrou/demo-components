@@ -1,0 +1,40 @@
+@layer components {
+.thumbnail-xs-scaled {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    width: calc(var(--scaled-tile-baseline) * var(--shortcut-scale));
+    gap: 6px;
+  }
+
+.thumbnail-xs-scaled__frame {
+    position: relative;
+    flex-shrink: 0;
+    width: calc(var(--scaled-tile-baseline) * var(--shortcut-scale));
+    height: calc(var(--scaled-tile-baseline) * var(--shortcut-scale));
+    border-radius: 12px;
+    overflow: hidden;
+  }
+
+.thumbnail-xs-scaled__frame-inner {
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    border-radius: 12px;
+  }
+
+.thumbnail-xs-scaled__caption {
+    width: calc(var(--scaled-tile-baseline) * var(--shortcut-scale));
+    min-height: 36px;
+    text-align: center;
+    color: var(--color-content-primary);
+    overflow-wrap: anywhere;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    overflow: hidden;
+  }
+}

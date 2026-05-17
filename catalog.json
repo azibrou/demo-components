@@ -1,0 +1,765 @@
+{
+  "$schema": "./catalog.schema.json",
+  "source": {
+    "repo": "Demo",
+    "path": "/Users/alehzibrou/projects/Demo",
+    "gitSha": "83d1a21",
+    "exportedAt": "2026-05-17T19:58:48.522Z"
+  },
+  "entries": [
+    {
+      "name": "AddressSelector",
+      "kind": "component",
+      "export": "AddressSelector",
+      "path": "src/components/AddressSelector/AddressSelector.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/address-selector.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "76281:33224"
+      ],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "Address row with location pin and avatar ring."
+    },
+    {
+      "name": "BasketFab",
+      "kind": "component",
+      "export": "BasketFab",
+      "path": "src/components/BasketFab/BasketFab.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/basket-fab.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "76330:68863",
+        "74934:235482"
+      ],
+      "dependsOn": [
+        "BasketFabContext"
+      ],
+      "contentAssets": [],
+      "summary": "Green basket FAB with badge pop animation."
+    },
+    {
+      "name": "ButtonPrimary",
+      "kind": "component",
+      "export": "ButtonPrimary",
+      "path": "src/components/ButtonPrimary/ButtonPrimary.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/button-primary.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "Primary CTA button (Tailwind-only)."
+    },
+    {
+      "name": "CarouselGridItem",
+      "kind": "component",
+      "export": "CarouselGridItem",
+      "path": "src/components/CarouselGridItem/CarouselGridItem.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/carousel-grid-item.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "70394:111364"
+      ],
+      "dependsOn": [
+        "QuickAddExpandPill",
+        "BasketFabContext"
+      ],
+      "contentAssets": [],
+      "summary": "Product grid tile with quick-add pill."
+    },
+    {
+      "name": "CarouselItem",
+      "kind": "component",
+      "export": "CarouselItem",
+      "path": "src/components/CarouselItem/CarouselItem.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/carousel-item.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "70394:111156"
+      ],
+      "dependsOn": [
+        "CarouselGridItem",
+        "HomeScaledCarousel"
+      ],
+      "contentAssets": [],
+      "summary": "Item carousel section with header and horizontal track."
+    },
+    {
+      "name": "EaterHomeHero",
+      "kind": "component",
+      "export": "EaterHomeHero",
+      "path": "src/components/EaterHomeHero/EaterHomeHero.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/eater-home-hero.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "74916:28087"
+      ],
+      "dependsOn": [
+        "AddressSelector"
+      ],
+      "contentAssets": [],
+      "summary": "Alternate eater home hero layout."
+    },
+    {
+      "name": "Favorite",
+      "kind": "component",
+      "export": "Favorite",
+      "path": "src/components/Favorite/Favorite.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/favorite.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "76330:71568"
+      ],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "Thumbnail favorite heart overlay."
+    },
+    {
+      "name": "FloatingTabBar",
+      "kind": "component",
+      "export": "FloatingTabBar",
+      "path": "src/components/FloatingTabBar/FloatingTabBar.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/floating-tab-bar.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "76281:68555"
+      ],
+      "dependsOn": [
+        "BasketFab",
+        "TabAction",
+        "BasketFabContext"
+      ],
+      "contentAssets": [],
+      "summary": "Floating bottom tab bar with compact animation."
+    },
+    {
+      "name": "HomeAllRestaurantsBlock",
+      "kind": "block",
+      "export": "HomeAllRestaurantsBlock",
+      "path": "src/blocks/home/HomeAllRestaurantsBlock/HomeAllRestaurantsBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/home-all-restaurants-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [
+        "ThumbnailLListBlock"
+      ],
+      "contentAssets": [
+        "public/bolt"
+      ],
+      "summary": "Home all restaurants vertical list."
+    },
+    {
+      "name": "HomeHeroBlock",
+      "kind": "block",
+      "export": "HomeHeroBlock",
+      "path": "src/blocks/home/HomeHeroBlock/HomeHeroBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/home-hero-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "76281:33163"
+      ],
+      "dependsOn": [
+        "AddressSelector"
+      ],
+      "contentAssets": [],
+      "summary": "Home hero with address and Bolt Plus promo."
+    },
+    {
+      "name": "HomeHorizontalScroll",
+      "kind": "component",
+      "export": "HomeHorizontalScroll",
+      "path": "src/components/HomeHorizontalScroll/HomeHorizontalScroll.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/home-horizontal-scroll.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "Horizontal scroll shell with gutter padding."
+    },
+    {
+      "name": "HomeMostPopularBlock",
+      "kind": "block",
+      "export": "HomeMostPopularBlock",
+      "path": "src/blocks/home/HomeMostPopularBlock/HomeMostPopularBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/home-most-popular-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [
+        "ThumbnailMRowBlock"
+      ],
+      "contentAssets": [
+        "public/bolt"
+      ],
+      "summary": "Home most popular restaurants row."
+    },
+    {
+      "name": "HomeOrderAgainBlock",
+      "kind": "block",
+      "export": "HomeOrderAgainBlock",
+      "path": "src/blocks/home/HomeOrderAgainBlock/HomeOrderAgainBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/home-order-again-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [
+        "HomeScaledRow",
+        "ThumbnailXs"
+      ],
+      "contentAssets": [],
+      "summary": "Home order-again row."
+    },
+    {
+      "name": "HomeRetailBlock",
+      "kind": "block",
+      "export": "HomeRetailBlock",
+      "path": "src/blocks/home/HomeRetailBlock/HomeRetailBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/home-retail-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "74923:235051"
+      ],
+      "dependsOn": [
+        "CarouselItem",
+        "CarouselGridItem"
+      ],
+      "contentAssets": [
+        "public/bolt"
+      ],
+      "summary": "Retail snippet provider + product carousel."
+    },
+    {
+      "name": "HomeSaveMeBlock",
+      "kind": "block",
+      "export": "HomeSaveMeBlock",
+      "path": "src/blocks/home/HomeSaveMeBlock/HomeSaveMeBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/home-save-me-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [
+        "ThumbnailMRowBlock"
+      ],
+      "contentAssets": [
+        "public/bolt"
+      ],
+      "summary": "Home save me restaurants row."
+    },
+    {
+      "name": "HomeScaledCarousel",
+      "kind": "component",
+      "export": "HomeScaledCarousel",
+      "path": "src/components/HomeScaledCarousel/HomeScaledCarousel.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/home-scaled-carousel.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "76281:68503"
+      ],
+      "dependsOn": [
+        "useShortcutScale"
+      ],
+      "contentAssets": [],
+      "summary": "Scaled carousel shell for shortcuts or product strips."
+    },
+    {
+      "name": "HomeScaledRow",
+      "kind": "component",
+      "export": "HomeScaledRow",
+      "path": "src/components/HomeScaledRow/HomeScaledRow.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/home-scaled-row.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [
+        "useShortcutScale"
+      ],
+      "contentAssets": [],
+      "summary": "Scaled horizontal row (shortcuts, order again)."
+    },
+    {
+      "name": "HomeSearchBlock",
+      "kind": "block",
+      "export": "HomeSearchBlock",
+      "path": "src/blocks/home/HomeSearchBlock/HomeSearchBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/home-search-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [
+        "SearchField"
+      ],
+      "contentAssets": [],
+      "summary": "Home search section wrapper."
+    },
+    {
+      "name": "HomeShortcutsBlock",
+      "kind": "block",
+      "export": "HomeShortcutsBlock",
+      "path": "src/blocks/home/HomeShortcutsBlock/HomeShortcutsBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/home-shortcuts-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "76281:68503"
+      ],
+      "dependsOn": [
+        "HomeScaledRow",
+        "ShortcutItem"
+      ],
+      "contentAssets": [],
+      "summary": "Home shortcuts row."
+    },
+    {
+      "name": "ListItem",
+      "kind": "component",
+      "export": "ListItem",
+      "path": "src/components/ListItem/ListItem.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/list-item.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [
+        "QuickAddExpandPill"
+      ],
+      "contentAssets": [],
+      "summary": "Shopping list row with quick-add."
+    },
+    {
+      "name": "NavBar",
+      "kind": "component",
+      "export": "NavBar",
+      "path": "src/components/NavBar/NavBar.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/nav-bar.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "Shopping list navigation bar."
+    },
+    {
+      "name": "QuickAddExpandPill",
+      "kind": "component",
+      "export": "QuickAddExpandPill",
+      "path": "src/components/QuickAddExpandPill/QuickAddExpandPill.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/quick-add-expand-pill.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "76328:68848"
+      ],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "Expandable plus/minus quantity pill."
+    },
+    {
+      "name": "Rating",
+      "kind": "component",
+      "export": "Rating",
+      "path": "src/components/Rating/Rating.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/rating.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "76330:71573"
+      ],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "Thumbnail rating badge."
+    },
+    {
+      "name": "SearchField",
+      "kind": "component",
+      "export": "SearchField",
+      "path": "src/components/SearchField/SearchField.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/search-field.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "76330:70427"
+      ],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "Home search input with filter chip."
+    },
+    {
+      "name": "ShortcutItem",
+      "kind": "component",
+      "export": "ShortcutItem",
+      "path": "src/components/ShortcutItem/ShortcutItem.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/shortcut-item.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "76281:68504"
+      ],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "Home shortcut tile (scaled ring + icon)."
+    },
+    {
+      "name": "StoreCardDividerBlock",
+      "kind": "block",
+      "export": "StoreCardDividerBlock",
+      "path": "src/blocks/stores/StoreCardDividerBlock/StoreCardDividerBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/store-card-divider-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "Decorative card divider."
+    },
+    {
+      "name": "StoreCategoriesBlock",
+      "kind": "block",
+      "export": "StoreCategoriesBlock",
+      "path": "src/blocks/stores/StoreCategoriesBlock/StoreCategoriesBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/store-categories-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "70394:111492"
+      ],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "Store categories grid."
+    },
+    {
+      "name": "StoreMiniBannersBlock",
+      "kind": "block",
+      "export": "StoreMiniBannersBlock",
+      "path": "src/blocks/stores/StoreMiniBannersBlock/StoreMiniBannersBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/store-mini-banners-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "70394:111124"
+      ],
+      "dependsOn": [
+        "HomeHorizontalScroll"
+      ],
+      "contentAssets": [],
+      "summary": "Store mini promo banner carousel."
+    },
+    {
+      "name": "StoreMoreToExploreBlock",
+      "kind": "block",
+      "export": "StoreMoreToExploreBlock",
+      "path": "src/blocks/stores/StoreMoreToExploreBlock/StoreMoreToExploreBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/store-more-to-explore-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "70394:111443"
+      ],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "More to explore category tiles."
+    },
+    {
+      "name": "StoreProductCarouselBlock",
+      "kind": "block",
+      "export": "StoreProductCarouselBlock",
+      "path": "src/blocks/stores/StoreProductCarouselBlock/StoreProductCarouselBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/store-product-carousel-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [
+        "CarouselItem"
+      ],
+      "contentAssets": [],
+      "summary": "Store product carousel by title."
+    },
+    {
+      "name": "StorePromoBannerBlock",
+      "kind": "block",
+      "export": "StorePromoBannerBlock",
+      "path": "src/blocks/stores/StorePromoBannerBlock/StorePromoBannerBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/store-promo-banner-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "70394:111155"
+      ],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "Full-width store promo banner."
+    },
+    {
+      "name": "StoreProviderHeaderBlock",
+      "kind": "block",
+      "export": "StoreProviderHeaderBlock",
+      "path": "src/blocks/stores/StoreProviderHeaderBlock/StoreProviderHeaderBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/store-provider-header-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "70408:1768062"
+      ],
+      "dependsOn": [],
+      "contentAssets": [
+        "public/bolt"
+      ],
+      "summary": "Store provider hero header."
+    },
+    {
+      "name": "StoreQuickNavBlock",
+      "kind": "block",
+      "export": "StoreQuickNavBlock",
+      "path": "src/blocks/stores/StoreQuickNavBlock/StoreQuickNavBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/store-quick-nav-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "70416:856462"
+      ],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "Store quick nav (search, categories, my list)."
+    },
+    {
+      "name": "TabAction",
+      "kind": "component",
+      "export": "TabAction",
+      "path": "src/components/TabAction/TabAction.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/tab-action.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [
+        "76315:68795"
+      ],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "Circular floating tab action (search)."
+    },
+    {
+      "name": "ThumbnailL",
+      "kind": "component",
+      "export": "ThumbnailL",
+      "path": "src/components/ThumbnailL/ThumbnailL.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/thumbnail-l.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [
+        "Favorite",
+        "Rating"
+      ],
+      "contentAssets": [],
+      "summary": "Large restaurant list card."
+    },
+    {
+      "name": "ThumbnailLListBlock",
+      "kind": "block",
+      "export": "ThumbnailLListBlock",
+      "path": "src/blocks/blocks/ThumbnailLListBlock/ThumbnailLListBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/thumbnail-llist-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [
+        "ThumbnailL",
+        "useThumbnailLScale"
+      ],
+      "contentAssets": [],
+      "summary": "Section block: vertical Thumbnail L list."
+    },
+    {
+      "name": "ThumbnailM",
+      "kind": "component",
+      "export": "ThumbnailM",
+      "path": "src/components/ThumbnailM/ThumbnailM.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/thumbnail-m.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [
+        "Favorite",
+        "Rating",
+        "ThumbnailMCarousel"
+      ],
+      "contentAssets": [],
+      "summary": "Medium restaurant carousel card."
+    },
+    {
+      "name": "ThumbnailMCarousel",
+      "kind": "component",
+      "export": "ThumbnailMCarousel",
+      "path": "src/components/ThumbnailMCarousel/ThumbnailMCarousel.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/thumbnail-mcarousel.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [
+        "useThumbnailMScale"
+      ],
+      "contentAssets": [],
+      "summary": "Thumbnail M horizontal carousel track."
+    },
+    {
+      "name": "ThumbnailMRowBlock",
+      "kind": "block",
+      "export": "ThumbnailMRowBlock",
+      "path": "src/blocks/blocks/ThumbnailMRowBlock/ThumbnailMRowBlock.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/blocks/thumbnail-mrow-block.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [
+        "ThumbnailMRowBlock",
+        "ThumbnailM",
+        "ThumbnailMCarousel"
+      ],
+      "contentAssets": [],
+      "summary": "Section block: headline + Thumbnail M carousel."
+    },
+    {
+      "name": "ThumbnailXs",
+      "kind": "component",
+      "export": "ThumbnailXs",
+      "path": "src/components/ThumbnailXs/ThumbnailXs.tsx",
+      "styles": [
+        "foundation/styles/index.css",
+        "foundation/styles/foundation.css",
+        "foundation/styles/components/thumbnail-xs.css"
+      ],
+      "stylesLocal": "styles.css",
+      "figma": [],
+      "dependsOn": [],
+      "contentAssets": [],
+      "summary": "Extra-small order-again thumbnail."
+    }
+  ]
+}

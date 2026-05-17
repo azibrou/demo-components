@@ -1,0 +1,43 @@
+@layer components {
+.carousel-grid-row--padded {
+    container-type: inline-size;
+    --carousel-gap: 0.75rem;
+    --carousel-tile-width: calc(
+      (100cqw - var(--home-gutter) - 2 * var(--carousel-gap)) / var(--carousel-visible-count)
+    );
+  }
+
+.carousel-grid-row--padded > article {
+    width: var(--carousel-tile-width);
+    flex-shrink: 0;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+@supports not (container-type: inline-size) {
+    .home-scaled-carousel {
+      --shortcut-scale: clamp(
+        0.65,
+        calc(
+          (100vw - 2 * var(--home-gutter) - (var(--scaled-tile-count) - 1) * var(--scaled-gap-baseline)) /
+            (var(--scaled-tile-count) * var(--scaled-tile-baseline))
+        ),
+        2.5
+      );
+    }
+
+    .home-product-carousel {
+      --shortcut-scale: clamp(0.65, calc(100vw / var(--scaled-design-width)), 2.5);
+      --carousel-tile-width: calc(
+        (100vw - var(--home-gutter) - 2 * var(--carousel-gap)) / var(--carousel-visible-count)
+      );
+    }
+
+    .carousel-grid-scrollport,
+    .carousel-grid-row--padded {
+      --carousel-tile-width: calc(
+        (100vw - var(--home-gutter) - 2 * var(--carousel-gap)) / var(--carousel-visible-count)
+      );
+    }
+  }
+}

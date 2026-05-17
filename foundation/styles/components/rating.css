@@ -1,0 +1,15 @@
+@layer components {
+/** Figma 76330:71573 — thumbnail rating badge. */
+  .thumbnail-rating {
+    position: absolute;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    overflow: hidden;
+    border-radius: 4px;
+    background-color: var(--color-static-bg-key-light, #fff);
+    padding: 4px 6px;
+    pointer-events: none;
+  }
+}

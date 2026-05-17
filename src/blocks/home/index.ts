@@ -1,0 +1,8 @@
+export { HomeHeroBlock, type HomeHeroBlockProps } from './HomeHeroBlock/HomeHeroBlock'
+export { HomeSearchBlock, type HomeSearchBlockProps } from './HomeSearchBlock/HomeSearchBlock'
+export { HomeShortcutsBlock } from './HomeShortcutsBlock/HomeShortcutsBlock'
+export { HomeOrderAgainBlock } from './HomeOrderAgainBlock/HomeOrderAgainBlock'
+export { HomeRetailBlock } from './HomeRetailBlock/HomeRetailBlock'
+export { HomeMostPopularBlock } from './HomeMostPopularBlock/HomeMostPopularBlock'
+export { HomeSaveMeBlock } from './HomeSaveMeBlock/HomeSaveMeBlock'
+export { HomeAllRestaurantsBlock } from './HomeAllRestaurantsBlock/HomeAllRestaurantsBlock'

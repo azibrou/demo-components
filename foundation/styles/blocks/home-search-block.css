@@ -1,0 +1,7 @@
+@layer components {
+.home-search-section {
+    margin-top: -24px;
+    margin-bottom: 0;
+    padding-bottom: 12px;
+  }
+}

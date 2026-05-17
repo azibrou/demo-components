@@ -1,0 +1,45 @@
+@layer components {
+/** Figma 76330:71568 — thumbnail favorite (elevation 1). */
+  .thumbnail-favorite {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+    filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.16));
+  }
+
+.thumbnail-favorite__heart {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+.thumbnail-favorite--m .thumbnail-favorite__heart {
+    width: 20px;
+    height: 20px;
+  }
+
+.thumbnail-favorite--l .thumbnail-favorite__heart {
+    width: 28px;
+    height: 28px;
+  }
+
+.thumbnail-favorite--m .thumbnail-favorite__heart-img {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+  }
+
+.thumbnail-favorite--l .thumbnail-favorite__heart-img {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+  }
+}

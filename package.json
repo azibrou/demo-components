@@ -1,0 +1,27 @@
+{
+  "name": "demo-components",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Bolt Food Demo UI reference library for Claude / design-to-code",
+  "scripts": {
+    "export": "node ../Demo/scripts/export-demo-components.mjs --out .",
+    "preview": "vite --config preview/vite.config.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-router-dom": "^7.14.1",
+    "typescript": "~6.0.2",
+    "vite": "^8.0.9"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18",
+    "react-router-dom": ">=6"
+  }
+}

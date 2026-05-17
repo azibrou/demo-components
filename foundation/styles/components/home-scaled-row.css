@@ -1,0 +1,39 @@
+@layer components {
+/**
+   * Figma home scaled rows (shortcuts, order again) — 375px baseline via HomeShortcutsBlock / HomeOrderAgainBlock.
+   */
+  .home-scaled-row {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+.home-scaled-row__scroll {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scroll-padding-inline: var(--shortcuts-gutter);
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+.home-scaled-row__scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+.home-scaled-row__track {
+    display: inline-flex;
+    vertical-align: top;
+    width: max-content;
+    max-width: none;
+    align-items: flex-start;
+    gap: calc(12px * var(--shortcut-scale));
+    padding: 0 var(--shortcuts-gutter) 0;
+    box-sizing: border-box;
+  }
+}

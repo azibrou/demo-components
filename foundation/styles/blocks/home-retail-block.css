@@ -1,0 +1,46 @@
+@layer components {
+/** Retail / wide product strips: gap scales; tile width fills 2.5 slots in the scrollport. */
+  .home-product-carousel {
+    container-type: inline-size;
+    --shortcut-scale: clamp(0.65, calc(100cqw / var(--scaled-design-width)), 2.5);
+    --carousel-gap: calc(var(--scaled-gap-baseline) * var(--shortcut-scale));
+    --carousel-tile-width: calc(
+      (100cqw - var(--home-gutter) - 2 * var(--carousel-gap)) / var(--carousel-visible-count)
+    );
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: hidden;
+  }
+
+.home-product-carousel .shortcuts-carousel-track {
+    padding-top: 0;
+  }
+
+@supports not (container-type: inline-size) {
+    .home-scaled-carousel {
+      --shortcut-scale: clamp(
+        0.65,
+        calc(
+          (100vw - 2 * var(--home-gutter) - (var(--scaled-tile-count) - 1) * var(--scaled-gap-baseline)) /
+            (var(--scaled-tile-count) * var(--scaled-tile-baseline))
+        ),
+        2.5
+      );
+    }
+
+    .home-product-carousel {
+      --shortcut-scale: clamp(0.65, calc(100vw / var(--scaled-design-width)), 2.5);
+      --carousel-tile-width: calc(
+        (100vw - var(--home-gutter) - 2 * var(--carousel-gap)) / var(--carousel-visible-count)
+      );
+    }
+
+    .carousel-grid-scrollport,
+    .carousel-grid-row--padded {
+      --carousel-tile-width: calc(
+        (100vw - var(--home-gutter) - 2 * var(--carousel-gap)) / var(--carousel-visible-count)
+      );
+    }
+  }
+}

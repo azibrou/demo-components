@@ -1,0 +1,77 @@
+@layer components {
+.shortcut-item-scaled {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+    box-sizing: border-box;
+    width: calc(var(--scaled-tile-baseline) * var(--shortcut-scale));
+    padding-inline: calc(4px * var(--shortcut-scale));
+    gap: 6px;
+  }
+
+.shortcut-item-scaled__ring {
+    position: relative;
+    aspect-ratio: 1;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 120px;
+    background-color: var(--color-bg-neutral-secondary);
+    width: calc(72px * var(--shortcut-scale));
+    height: calc(72px * var(--shortcut-scale));
+  }
+
+.shortcut-item-scaled__icon-slot {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: calc(48px * var(--shortcut-scale));
+    height: calc(48px * var(--shortcut-scale));
+    transform: translate(-50%, -50%);
+  }
+
+.shortcut-item-scaled__icon-slot--ice-cream {
+    width: calc(56px * var(--shortcut-scale));
+    height: calc(56px * var(--shortcut-scale));
+    top: calc(50% + 1px * var(--shortcut-scale));
+  }
+
+.shortcut-item-scaled__icon-img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+  }
+
+.shortcut-item-scaled__icon-img--basket {
+    position: absolute;
+    left: -26.19%;
+    top: -23.57%;
+    width: 152.46%;
+    height: 152.46%;
+  }
+
+.shortcut-item-scaled__icon-img--ice-cream {
+    position: absolute;
+    left: -23.21%;
+    top: -19.64%;
+    width: 142.86%;
+    height: 142.86%;
+  }
+
+.shortcut-item-scaled__label {
+    box-sizing: border-box;
+    height: 36px;
+    min-height: 36px;
+    width: 100%;
+    text-align: center;
+    color: var(--color-content-primary);
+    overflow: hidden;
+    word-break: break-word;
+  }
+
+.shortcut-item-scaled__label--single-line {
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}

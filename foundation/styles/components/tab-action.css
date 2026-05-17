@@ -1,0 +1,38 @@
+@layer components {
+/**
+   * Shared elevation — tab bar pill, tab actions (76315:68795), basket FAB.
+   * Matches legacy tab bar `drop-shadow(0px 4px 6px rgba(0,0,0,0.2))`.
+   */
+  .floating-chrome-shadow {
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.2);
+  }
+
+.floating-tab-bar__icon {
+    flex-shrink: 0;
+    transform: translate3d(0, 0, 0);
+    backface-visibility: hidden;
+  }
+
+.floating-tab-bar__motion[data-animating='collapse'] .floating-tab-bar__icon {
+    animation: floating-tab-bar-compact-icon var(--ftb-ms) var(--ftb-ease) forwards;
+  }
+
+.floating-tab-bar__motion[data-animating='expand'] .floating-tab-bar__icon {
+    animation: floating-tab-bar-compact-icon var(--ftb-ms) var(--ftb-ease) reverse forwards;
+  }
+
+.floating-tab-bar__pill[data-compact='true'] .floating-tab-bar__motion:not([data-animating]) .floating-tab-bar__icon {
+    transform: translate3d(0, var(--ftb-icon-shift), 0);
+  }
+
+.floating-tab-bar__pill[data-compact='false'] .floating-tab-bar__motion:not([data-animating]) .floating-tab-bar__icon {
+    transform: translate3d(0, 0, 0);
+  }
+
+@media (prefers-reduced-motion: reduce) {
+    .floating-tab-bar__motion[data-animating] .floating-tab-bar__icon,
+    .floating-tab-bar__motion[data-animating] .floating-tab-bar__label-row {
+      animation: none;
+    }
+  }
+}

@@ -1,0 +1,88 @@
+@layer components {
+/**
+   * Thumbnail M carousel — 1.5 tiles @ 375px; 24px scroll gutters; media scales only.
+   */
+  .thumbnail-m-carousel {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+.thumbnail-m-carousel__scroll {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    -webkit-overflow-scrolling: touch;
+    scroll-padding-inline: var(--thumbnail-m-gutter);
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+.thumbnail-m-carousel__scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+.thumbnail-m-carousel__track {
+    display: inline-flex;
+    vertical-align: top;
+    width: max-content;
+    max-width: none;
+    align-items: flex-start;
+    gap: calc(var(--thumbnail-m-gap, 12px) * var(--thumbnail-m-scale));
+    padding-inline: var(--thumbnail-m-gutter);
+    box-sizing: border-box;
+  }
+
+.thumbnail-m-row {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    margin-top: 0;
+    padding-top: 16px;
+    padding-bottom: 16px;
+  }
+
+.thumbnail-m-row__header {
+    display: flex;
+    min-height: 25px;
+    align-items: center;
+  }
+
+.thumbnail-m-scaled {
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    width: calc(210px * var(--thumbnail-m-scale));
+    gap: 4px;
+    box-sizing: border-box;
+  }
+
+.thumbnail-m-scaled__media {
+    position: relative;
+    width: 100%;
+    height: calc(105px * var(--thumbnail-m-scale));
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: calc(8px * var(--thumbnail-m-scale));
+  }
+
+.thumbnail-m-scaled__body {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+.thumbnail-m__media {
+    overflow: hidden;
+    border-radius: 8px;
+  }
+}

@@ -1,0 +1,58 @@
+@layer components {
+.basket-fab__button--hidden {
+    transform: scale(0.35);
+    opacity: 0;
+  }
+
+.basket-fab__button--shown {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+.basket-fab__button--in {
+    animation: basket-fab-pop 100ms ease-out forwards;
+  }
+
+.basket-fab__button--out {
+    animation: basket-fab-pop 100ms ease-out reverse forwards;
+  }
+
+.basket-fab__badge--in {
+    transform-origin: center;
+    animation: basket-fab-badge-pop 220ms cubic-bezier(0.34, 1.35, 0.64, 1) forwards;
+  }
+
+.basket-fab__badge--out {
+    transform-origin: center;
+    animation: basket-fab-badge-pop 220ms cubic-bezier(0.34, 1.35, 0.64, 1) reverse forwards;
+  }
+
+@keyframes basket-fab-pop {
+    from {
+      transform: scale(0.35);
+      opacity: 0;
+    }
+    to {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+
+@keyframes basket-fab-badge-pop {
+    0% {
+      transform: scale(0.35);
+      opacity: 0;
+    }
+    55% {
+      transform: scale(1.14);
+      opacity: 1;
+    }
+    78% {
+      transform: scale(0.94);
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+}

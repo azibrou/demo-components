@@ -1,0 +1,14 @@
+@layer components {
+/**
+   * Quick add pill — width only (no max-width); ease-out expand/collapse 100ms.
+   */
+  .quick-add-expand-pill {
+    width: 2.25rem;
+    max-width: 100%;
+    transition: width 100ms ease-out;
+  }
+
+.quick-add-expand-pill[data-open='true'] {
+    width: 100%;
+  }
+}

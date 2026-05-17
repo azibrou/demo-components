@@ -1,0 +1,82 @@
+@layer components {
+/**
+   * Figma 76281:33163 — full width, locked 232px tall; nothing inside may scroll.
+   */
+  .hero-banner {
+    --hero-banner-gutter: 24px;
+    --hero-banner-height: 232px;
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    height: var(--hero-banner-height);
+    max-height: var(--hero-banner-height);
+    min-height: var(--hero-banner-height);
+    overflow: clip;
+    overscroll-behavior: none;
+    box-sizing: border-box;
+  }
+
+.hero-banner__illustration {
+    position: absolute;
+    inset: 0;
+    overflow: clip;
+    pointer-events: none;
+  }
+
+.hero-banner__illustration img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    display: block;
+    height: 100%;
+    width: auto;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    object-position: right bottom;
+    pointer-events: none;
+  }
+
+.hero-banner__content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    height: 100%;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-bottom: 0;
+    padding-inline: var(--hero-banner-gutter);
+    box-sizing: border-box;
+    overscroll-behavior: none;
+    vertical-align: bottom;
+  }
+
+.hero-banner .address-selector {
+    margin-top: 0;
+  }
+
+.hero-banner__promo {
+    flex-shrink: 0;
+    height: 112px;
+    margin: 0;
+    margin-bottom: 56px;
+  }
+
+.hero-banner__promo-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    width: 180px;
+    padding-block: 12px;
+  }
+
+.hero-banner__promo-title {
+    margin: 0;
+  }
+
+/** Figma 76281:33169 — 20px action row. */
+  .hero-banner__promo-action {
+    height: 20px;
+  }
+}
